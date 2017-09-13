@@ -43,17 +43,17 @@ Spatial databases are databases with specific support for geospatial data and ev
 * [GIS Cloud](http://www.giscloud.com)
 
 ## Javascript Web Mapping APIs
-* Google Maps
-* ArcGIS Javascript API
-* Leaflet
-* OpenLayers
+* [Google Maps](https://developers.google.com/maps/documentation/javascript/)
+* ArcGIS Javascript API ([version 3.2.1](https://developers.arcgis.com/javascript/3/))  ([version 4.x](https://developers.arcgis.com/javascript/latest))
+* Leaflet ([website](http://www.leafletjs.org)) ([github](https://github.com/Leaflet/Leaflet))
+* OpenLayers ([website](http://www.openlayers.org)) ([github](https://github.com/openlayers/openlayers))
 * MapboxGL and Mapbox.js
 * Carto.js 
 * Mapquest
 * Bing Maps
 
 ## Other GIS-related libraries
-* Turf.js - javascript library for spatial analysis in the browser and Node.js environments
+* [Turf.js]([website](http://www.turfjs.org)) ([github](https://github.com/Turfjs/turf)) - javascript library for spatial analysis in the browser and Node.js environments
 * [Mapshaper.js](https://github.com/mbloch/mapshaper)
 * Koop.js
 * Terraformer
