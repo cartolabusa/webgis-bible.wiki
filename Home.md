@@ -5,11 +5,12 @@ If you are looking for a general GIS wiki-resource, take a look at [https://www.
 
 ## Data Management
 ### GIS Data Servers
-* GeoServer
-* MapServer
+* GeoServer ([website](http://geoserver.org)) ([github](https://github.com/geoserver/geoserver))
+* MapServer ([website](http://www.mapserver.org)) ([github](https://github.com/mapserver/mapserver))
 * ArcGIS Server
-* Tilecache
-* Tilestache
+* [Tilecache] ([website](http://tilecache.org)) ([github](https://github.com/OSGeo/tilecache))
+* Tilestache ([website](http://tilestache.org)) ([github](https://github.com/TileStache/TileStache))
+* ArcGIS Server
 * Dirt Simple PostGIS HTTP API
 * [PGRestAPI/SpatialServer](https://github.com/spatialdev/PGRestAPI)
 * [TileserverGL](https://github.com/klokantech/tileserver-gl)
