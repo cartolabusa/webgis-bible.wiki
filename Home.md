@@ -1,26 +1,41 @@
-# Welcome to CartoLab's GIS Bible!
-### This is intended to be a constantly-updated resource about GIS resources.  It mostly has a slant towards technology solutions. 
+# Welcome to CartoLab's Web GIS Bible!
+### This is intended to be a constantly-updated resource about GIS resources for the web.  
 
-## Basics of GIS
-* What is GIS?
-* Mapping/Cartography
-* Spatial Analysis
-* Data Management
+If you are looking for a general GIS wiki-resource, take a look at [https://www.reddit.com/r/gis/wiki/index](https://www.reddit.com/r/gis/wiki/index)
 
-## Desktop GIS
-#### commonly used desktop packages
-* ArcGIS Desktop
-* ArcGIS Pro
-* QGIS
+## Data Management
+### GIS Data Servers
+* GeoServer
+* MapServer
+* ArcGIS Server
+* Tilecache
+* Tilestache
+* Dirt Simple PostGIS HTTP API
 
-## Web GIS
-### Cloud-based GIS Platforms (PaaS)
+### File Formats
+In the Desktop GIS world, shapefiles are the most common file format but they are not generally used in web GIS.
+* GeoJSON
+* KML/KMZ
+* TopoJSON
+* Raster/Image Tiles
+* Vector Tiles
+* Web Mapping Services
+* Web Feature Services
+
+###Spatial Databases
+* PostgreSQL/PostGIS
+* MySQL
+* SQLite/SpatiaLite
+* ESRI Geodatabases/ArcSDE
+* 
+
+## Cloud-based GIS Platforms (PaaS)
 * ArcGIS Online
 * Carto (formerly CartoDB)
 * Mapbox
 * GIS Cloud
 
-### Javascript Web Mapping APIs
+## Javascript Web Mapping APIs
 * Google Maps
 * ArcGIS Javascript API
 * Leaflet
@@ -29,7 +44,7 @@
 * Carto API
 * Mapquest
 
-### Other GIS-related libraries
+## Other GIS-related libraries
 * Turf.js - javascript library for spatial analysis in the browser and Node.js environments
 * Mapshaper.js
 * Koop.js
