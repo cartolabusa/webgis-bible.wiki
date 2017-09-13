@@ -45,15 +45,15 @@ Spatial databases are databases with specific support for geospatial data and ev
 ## Javascript Web Mapping APIs
 * [Google Maps](https://developers.google.com/maps/documentation/javascript/)
 * ArcGIS Javascript API ([version 3.2.1](https://developers.arcgis.com/javascript/3/))  ([version 4.x](https://developers.arcgis.com/javascript/latest))
-* Leaflet ([website](http://www.leafletjs.org)) ([github](https://github.com/Leaflet/Leaflet))
-* OpenLayers ([website](http://www.openlayers.org)) ([github](https://github.com/openlayers/openlayers))
+* Leaflet ([website](http://leafletjs.org)) ([github](https://github.com/Leaflet/Leaflet))
+* OpenLayers ([website](http://openlayers.org)) ([github](https://github.com/openlayers/openlayers))
 * [MapboxGL](https://github.com/mapbox/mapbox-gl-js) and [Mapbox.js](https://github.com/mapbox/mapbox.js)
 * Carto.js 
 * Mapquest
 * Bing Maps
 
 ## Other GIS-related libraries
-* Turf.js([website](http://www.turfjs.org)) ([github](https://github.com/Turfjs/turf)) - javascript library for spatial analysis in the browser and Node.js environments
+* Turf.js([website](http://turfjs.org)) ([github](https://github.com/Turfjs/turf)) - javascript library for spatial analysis in the browser and Node.js environments
 * [Mapshaper.js](https://github.com/mbloch/mapshaper)
 * [Koop.js](https://github.com/koopjs/koop)
 * [Terraformer](https://github.com/Esri/terraformer)
