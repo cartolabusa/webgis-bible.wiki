@@ -12,13 +12,13 @@ If you are looking for a general GIS wiki-resource, take a look at [https://www.
 * TileStache ([website](http://tilestache.org)) ([github](https://github.com/TileStache/TileStache))
 * Dirt Simple PostGIS HTTP API
 * [PGRestAPI/SpatialServer](https://github.com/spatialdev/PGRestAPI)
-* TileserverGL ([website](http://tileserver.org))(https://github.com/klokantech/tileserver-gl))
+* TileserverGL ([website](http://tileserver.org)) ([github](https://github.com/klokantech/tileserver-gl))
 *
 
 ### File Formats
 In the Desktop GIS world, shapefiles are the most common file format but they are not generally used in web GIS.
 * [GeoJSON](http://geojson.org/) `
-* KML/KMZ
+* [KML/KMZ](https://en.wikipedia.org/wiki/Keyhole_Markup_Language)
 * [TopoJSON](https://github.com/topojson/topojson)
 * Raster/Image Tiles
 * Vector Tiles
@@ -28,7 +28,7 @@ In the Desktop GIS world, shapefiles are the most common file format but they ar
 ### Spatial Databases
 Spatial databases are databases with specific support for geospatial data and even some analysis operations.
 
-* PostgreSQL/PostGIS
+* PostGIS ([website](http://postgis.net/)) ([github](https://github.com/postgis/postgis/))
 * MySQL
 * SQLite/SpatiaLite
 * ESRI Geodatabases/ArcSDE
@@ -48,7 +48,7 @@ Spatial databases are databases with specific support for geospatial data and ev
 * Leaflet ([website](http://leafletjs.org)) ([github](https://github.com/Leaflet/Leaflet))
 * OpenLayers ([website](http://openlayers.org)) ([github](https://github.com/openlayers/openlayers))
 * [MapboxGL](https://github.com/mapbox/mapbox-gl-js) and [Mapbox.js](https://github.com/mapbox/mapbox.js)
-* Carto.js 
+* Carto.js  ([website](https://carto.com/docs/carto-engine/carto-js/)) ([github](https://github.com/CartoDB/cartodb.js))
 * Mapquest
 * Bing Maps
 
