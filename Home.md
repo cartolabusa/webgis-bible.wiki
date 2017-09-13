@@ -12,7 +12,7 @@ If you are looking for a general GIS wiki-resource, take a look at [https://www.
 * TileStache ([website](http://tilestache.org)) ([github](https://github.com/TileStache/TileStache))
 * Dirt Simple PostGIS HTTP API
 * [PGRestAPI/SpatialServer](https://github.com/spatialdev/PGRestAPI)
-* [TileserverGL](https://github.com/klokantech/tileserver-gl)
+* TileserverGL ([website](http://tileserver.org))(https://github.com/klokantech/tileserver-gl))
 *
 
 ### File Formats
