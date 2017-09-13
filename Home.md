@@ -11,29 +11,36 @@ If you are looking for a general GIS wiki-resource, take a look at [https://www.
 * Tilecache
 * Tilestache
 * Dirt Simple PostGIS HTTP API
+* [PGRestAPI/SpatialServer](https://github.com/spatialdev/PGRestAPI)
+* [TileserverGL](https://github.com/klokantech/tileserver-gl)
+*
 
 ### File Formats
 In the Desktop GIS world, shapefiles are the most common file format but they are not generally used in web GIS.
-* GeoJSON
+* [GeoJSON](http://geojson.org/) `
 * KML/KMZ
-* TopoJSON
+* [TopoJSON](https://github.com/topojson/topojson)
 * Raster/Image Tiles
 * Vector Tiles
 * Web Mapping Services
 * Web Feature Services
 
-###Spatial Databases
+### Spatial Databases
+Spatial databases are databases with specific support for geospatial data and even some analysis operations.
+
 * PostgreSQL/PostGIS
 * MySQL
 * SQLite/SpatiaLite
 * ESRI Geodatabases/ArcSDE
-* 
+* MongoDB
+* Oracle
+* SQL Server
 
 ## Cloud-based GIS Platforms (PaaS)
-* ArcGIS Online
-* Carto (formerly CartoDB)
-* Mapbox
-* GIS Cloud
+* [ArcGIS Online](http://www.arcgis.com)
+* [Carto (formerly CartoDB)](http://www.carto.com)
+* [Mapbox](http://www.mapbox.com)
+* [GIS Cloud](http://www.giscloud.com)
 
 ## Javascript Web Mapping APIs
 * Google Maps
@@ -41,14 +48,23 @@ In the Desktop GIS world, shapefiles are the most common file format but they ar
 * Leaflet
 * OpenLayers
 * MapboxGL and Mapbox.js
-* Carto API
+* Carto.js 
 * Mapquest
+* Bing Maps
 
 ## Other GIS-related libraries
 * Turf.js - javascript library for spatial analysis in the browser and Node.js environments
-* Mapshaper.js
+* [Mapshaper.js](https://github.com/mbloch/mapshaper)
 * Koop.js
 * Terraformer
+* Mapnik
+* US Census City SDK
+* [Rasterio](https://github.com/mapbox/rasterio)
+
+## Other Data Visualization Tools
+Some tools that have some crossover to GIS, but are generally thought of as data viz or business intelligence tools
+* Tableau
+* D3
 
 
 
